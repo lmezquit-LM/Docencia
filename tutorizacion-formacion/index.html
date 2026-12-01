@@ -80,7 +80,22 @@
 .studentOutput b{display:block;font-size:8.4px;line-height:1.25;color:var(--blue)}
 .studentOutput p{font-size:7px;color:var(--muted);margin:3px 0 0;line-height:1.25}
 </style>
-</head><body><main class="page">
+<style id="compact-tutoring-layout">
+/* Reserve the footer's actual height instead of 130px of empty space. */
+@media(min-width:821px){
+html,body{height:100%;overflow:hidden}
+.page{height:100vh;min-height:0;padding:12px 24px;display:flex;flex-direction:column}
+.top{height:70px;flex:0 0 70px}
+.title{height:60px;flex:0 0 60px}
+.main{height:auto;min-height:0;flex:1}
+.bands{min-height:0;gap:8px;padding-bottom:8px}
+.rightScroll{grid-template-rows:minmax(0,1fr) 76px}
+.path{gap:4px!important;padding:8px 14px!important}
+.step{min-height:36px!important;padding:4px 8px;flex:1 0 auto}
+.drawer{position:fixed;top:12px;bottom:12px;height:auto;max-height:calc(100vh - 24px)}
+.drawerBody{height:calc(100% - 58px)}
+}
+</style></head><body><main class="page">
 <section class="top">
 <div class="kpi kpiTFG">
       <strong>31</strong>

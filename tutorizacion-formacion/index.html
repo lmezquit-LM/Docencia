@@ -27,7 +27,7 @@
 .ico{width:27px;height:27px;border-radius:8px;background:#eef4f7;color:var(--blue);display:grid;place-items:center;font-size:15px;font-weight:900}
 .step:nth-child(3n+2) .ico{background:#eaf8ee;color:var(--green)}.step:nth-child(3n) .ico{background:#fff6d9;color:#b88700}
 .step b{display:block;font-size:8.4px;color:var(--blue);line-height:1.1}.step span{display:block;font-size:7px;color:var(--muted);margin-top:2px}.step time{font-size:7.3px;color:var(--muted);text-align:right;font-weight:700}
-.estudia{border-top:1px solid var(--line);padding:9px 14px 10px;background:#fbfcfc}.estudiaTop{display:flex;justify-content:space-between;align-items:baseline}.estudiaTop b{font-size:10px;color:var(--blue)}.estudiaTop strong{font-size:20px;color:var(--green)}.estudia p{margin:2px 0 7px;font-size:7px;color:var(--muted)}.years{display:grid;grid-template-columns:repeat(9,1fr);gap:3px}.yr{background:#fff;border:1px solid #dfe7e9;border-radius:7px;text-align:center;padding:5px 1px;font-size:6.5px;color:var(--blue);font-weight:700}
+.estudia{border-top:1px solid var(--line);padding:9px 14px 10px;background:#fbfcfc}.estudiaTop{display:flex;justify-content:space-between;align-items:baseline}.estudiaTop b{font-size:12px;color:var(--blue)}.estudiaTop strong{font-size:20px;color:var(--green)}.estudia p{margin:2px 0 7px;font-size:7px;color:var(--muted)}.years{display:grid;grid-template-columns:repeat(9,1fr);gap:3px}.yr{background:#fff;border:1px solid #dfe7e9;border-radius:7px;text-align:center;padding:5px 1px;font-size:6.5px;color:var(--blue);font-weight:700}
 .drawer{position:absolute;right:34px;top:184px;width:535px;height:542px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:none;display:none;z-index:10;overflow:hidden}
 .drawer.show{display:block}.drawerHead{height:58px;padding:12px 15px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.drawerHead b{color:var(--blue);font-size:12px}.close{border:0;background:#eef3f4;border-radius:50%;width:28px;height:28px;cursor:pointer;color:var(--blue);font-size:17px}
 .drawerBody{height:484px;overflow:auto;padding:9px 13px}.tfg{padding:8px 7px;border-bottom:1px solid #edf1f2}.tfg b{display:block;font-size:8.2px;color:var(--blue);line-height:1.25}.tfg span{font-size:6.8px;color:var(--muted)} 
@@ -95,7 +95,19 @@ html,body{height:100%;overflow:hidden}
 .drawer{position:fixed;top:12px;bottom:12px;height:auto;max-height:calc(100vh - 24px)}
 .drawerBody{height:calc(100% - 58px)}
 }
-</style></head><body><main class="page">
+</style><style id="tutoring-two-columns">
+@media(min-width:821px){
+.page{padding-bottom:24px}
+.left{grid-template-rows:45px minmax(0,1fr) auto}
+.bands{justify-content:space-evenly;padding:10px 16px;gap:7px}
+.band{padding:7px 10px}
+.track{margin:5px 0 4px;height:11px}
+.left .estudia{padding:10px 16px 14px}
+.rightScroll{display:block;min-height:0;overflow:visible}
+.right .path{height:100%;overflow:visible!important;display:grid;grid-template-rows:repeat(8,minmax(0,1fr));gap:7px!important;padding:12px 14px 16px!important}
+.right .step{min-height:0!important;padding:5px 8px}
+}
+</style><style id="no-duplicate-heading">.main{margin-top:12px}@media(min-width:821px){.main{flex:1;min-height:0}}</style></head><body><main class="page">
 <section class="top">
 <div class="kpi kpiTFG">
       <strong>31</strong>
@@ -113,17 +125,16 @@ html,body{height:100%;overflow:hidden}
 <div class="kpi green"><strong>8</strong><div><span>Tutorizaciones especializadas</span><small>6 estudiantes · becas, contratos, prácticas y formación</small></div></div>
 <div class="kpi gold"><strong>9</strong><div><span>Proyectos Estudia e Investiga</span><small>Tutorización de alumnado · 9 cursos académicos</small></div></div>
 </section>
-<section class="title"><h1>Tutorización y formación de estudiantes</h1><p>Dirección de TFG, formación investigadora y tutorización de alumnado en diferentes etapas de su trayectoria académica.</p></section>
 <section class="main">
 <article class="panel left"><div class="head"><strong>Huella temática de los TFG tutorizados</strong><span>Clica en cada banda para consultar los TFG vinculados</span></div>
 <div class="bands">
 <div class="band" onclick="openBand(0)"><div class="bandTop"><b>Personalidad y diferencias individuales</b><em>18</em></div><div class="track"><div class="fill" style="width:100.0%"></div></div><div class="keywords">personalidad · FFM · neuroticismo · impulsividad</div></div><div class="band" onclick="openBand(1)"><div class="bandTop"><b>Adicciones y conductas adictivas</b><em>16</em></div><div class="track"><div class="fill" style="width:88.9%"></div></div><div class="keywords">alcohol · cannabis · gambling · gaming</div></div><div class="band" onclick="openBand(2)"><div class="bandTop"><b>Psicopatología y salud mental</b><em>14</em></div><div class="track"><div class="fill" style="width:77.8%"></div></div><div class="keywords">problemas interiorizados · problemas exteriorizados · depresión · conducta antisocial</div></div><div class="band" onclick="openBand(3)"><div class="bandTop"><b>Evaluación, instrumentos y psicometría</b><em>8</em></div><div class="track"><div class="fill" style="width:44.4%"></div></div><div class="keywords">cuestionarios · validez · fiabilidad · adaptación</div></div>
 <div class="note">Las categorías no son excluyentes: un TFG puede contribuir a más de una banda temática.</div>
-</div></article>
+</div><div class="estudia"><div class="estudiaTop"><b>Programa Estudia e Investiga</b><strong>9</strong></div><p>Proyectos de Innovación Educativa Institucional · tutorización de alumnado</p><div class="years"><div class="yr">2012–13</div><div class="yr">2013–14</div><div class="yr">2014–15</div><div class="yr">2015–16</div><div class="yr">2020–21</div><div class="yr">2021–22</div><div class="yr">2022–23</div><div class="yr">2023–24</div><div class="yr">2025–26</div></div></div></article>
 <article class="panel right"><div class="head"><strong>Itinerarios de formación y tutorización</strong><span>Modalidades registradas</span></div><div class="rightScroll"><div class="path">
 <div class="step collab"><div class="ico">◇</div><div><b>Beca de colaboración MEC</b><span>Andrea Cuevas Carda · 1 curso académico</span></div><time>2015–2016</time></div><div class="step practices studentInteractive" onclick="openStudent('alba')"><div class="ico">▣</div><div><b>Prácticas académicas externas</b><span>Alba Monfil Carratalá · 1 curso académico · <b>2 congresos · 1 artículo científico</b></span></div><time>2018–2019</time></div><div class="step predoc"><div class="ico">↑</div><div><b>Contrato predoctoral FPI</b><span>Verónica Vidal Arenas · 4 cursos académicos</span></div><time>2019–2024</time></div><div class="step novel"><div class="ico">◎</div><div><b>Formación Profesorado Novel UJI</b><span>Verónica Vidal Arenas · 2 cursos académicos</span></div><time>2020–2022</time></div><div class="step predoc"><div class="ico">↑</div><div><b>Contrato predoctoral FPI</b><span>Claudia Ferrer Asensio · 4 cursos académicos</span></div><time>2024–2027</time></div><div class="step novel"><div class="ico">◎</div><div><b>Formación Profesorado Novel UJI</b><span>Claudia Ferrer Asensio · 2 cursos académicos</span></div><time>2024–2026</time></div><div class="step predoc"><div class="ico">↑</div><div><b>Contrato predoctoral PNSD</b><span>Álvaro Ortega Pérez · 1 año</span></div><time>2024–2025</time></div><div class="step init studentInteractive" onclick="openStudent('zaira')"><div class="ico">○</div><div><b>Beca de iniciación a la investigación</b><span>Zaira Denia Rovira · 10 meses · <b>3 congresos</b></span></div><time>2026</time></div>
 </div>
-<div class="estudia"><div class="estudiaTop"><b>Programa Estudia e Investiga</b><strong>9</strong></div><p>Proyectos de Innovación Educativa Institucional · tutorización de alumnado</p><div class="years"><div class="yr">2012–13</div><div class="yr">2013–14</div><div class="yr">2014–15</div><div class="yr">2015–16</div><div class="yr">2020–21</div><div class="yr">2021–22</div><div class="yr">2022–23</div><div class="yr">2023–24</div><div class="yr">2025–26</div></div></div></div></article></section>
+</div></article></section>
 <div class="drawer" id="drawer"><div class="drawerHead"><b id="drawerTitle"></b><button class="close" onclick="closeDrawer()">×</button></div><div class="drawerBody" id="drawerBody"></div></div>
 </main>
 <script>
